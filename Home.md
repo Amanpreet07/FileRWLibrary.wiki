@@ -1,4 +1,3 @@
-# Still writing.
 ## HOW TO USE?
 1. Download the >jar and include in your build folder.
 Add the FileRWLibrary.jar to your project build library(on Eclipse and Netbeans).
