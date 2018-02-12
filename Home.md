@@ -40,8 +40,48 @@ Add the FileRWLibrary.jar to your project build library(on Eclipse and Netbeans)
 
 --> method : readLastn(count, filename, path, dec_type); Returns String array if records exist otherwise nothing
 
---> method : readFilterInc(text, filename, path, dec_type)' Returns String array if records exist otherwise nothing
+--> method : readFilterInc(text, filename, path, dec_type); Returns String array if records exist otherwise nothing
 
 --> method : readFilterExc(text, filename, path, dec_type); Returns String array if records exist otherwise nothing
 
 **NOTE: All these methods have overridden verison with "KEY" as added parameter to use for decryption if custom encryption is used while writing.**
+
+#### Package "security"
+-> class **EncDec**
+
+**Default encryption key is *TOMMARVOLORIDDLE* **
+
+--> method : encrypt(text); Returns encrypted text(AES-128)
+
+--> method : decrypt(text); Returns decrypted text(AES-128)
+
+--> method : encrypt(text, key); Returns encrypted text(AES-128) with custom key.
+
+--> method : decrypt(text, key); Returns decrypted text(AES-128) with custom key.
+
+#### Package "setup"
+-> class **SetupManager**
+
+--> method : createFolder(foldername, path); To create a folder.
+
+--> method : removeFolder(foldername, path); To remove an empty folder.
+
+--> method : removeFolder_contents(foldername, path); To delete entire directory.
+
+--> method : createFile(filename, path); To create a new file
+
+--> method : removeFile(filename, path); To delete a file
+
+--> method : rename(filename, path, new_name); Renames both files and folders.
+
+--> method : getDir(String); Returns most used paths.
++ "home" - Home Directory
++ "documents" - Documents
++ "downloads" - Downloads
++ "desktop" - Desktop
++ "username" - OS username
+
+--> method : backupFolder(target, destination); Makes a copy of entire folder and its sub-folders to destination.
+
+#### Package "writelib"
+->
