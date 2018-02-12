@@ -26,7 +26,21 @@ Add the FileRWLibrary.jar to your project build library(on Eclipse and Netbeans)
 -> String text : text to search for to include or exclude.
 
 -> String key : 16 character key for custom decryption. 
+
+-> String data : String or text to write to file.
+
+-> String data[] : String array or multiline text to write to file.
+
+-> Boolean append : "True" to write to next line and "false" to write continuously.
  
+-> int enc_type : 1 for encryption, 2 for plain text.
+
+-> String old_data : Text to look for
+
+-> String new_data : Text to replace old_data with.
+
+-> int mode : 1 or DELETE for only removal of old_text, 2 or UPDATE for overwriting of old_text with new_text.
+
 #### Package "readlib"
 -> class **"Reader"**
 
@@ -84,4 +98,16 @@ Add the FileRWLibrary.jar to your project build library(on Eclipse and Netbeans)
 --> method : backupFolder(target, destination); Makes a copy of entire folder and its sub-folders to destination.
 
 #### Package "writelib"
-->
+-> class **Writer**
+
+--> method : writeData_Single(filename, path, data, append, enc_type); Writes the line to file.
+
+--> method : writeData_Block(filename, path, data[], append, enc_type); Writes entire block to file.
+
+--> method : overwrite_Line(filename, path, old_data, new_data, enc_type, mode); Overwrites or removes the line.
+
+**NOTE: All these methods have overridden verison with "KEY" as added parameter to use for decryption if custom encryption is used while writing.**
+
+--> method : clearFile(filename, path); Removes all data from the file.
+
+---
