@@ -106,7 +106,7 @@ Add the FileRWLibrary.jar to your project build library(on Eclipse and Netbeans)
 
 --> method : overwrite_Line(filename, path, old_data, new_data, enc_type, mode); Overwrites or removes the line.
 
-**NOTE: All these methods have overridden verison with "KEY" as added parameter to use for decryption if custom encryption is used while writing.**
+**NOTE: All these methods have overridden verison with "KEY" as added parameter to use for encryption if custom encryption is required.**
 
 --> method : clearFile(filename, path); Removes all data from the file.
 
